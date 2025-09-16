@@ -1,0 +1,15 @@
+[package]
+name = "Blockchain-login-system"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xd4d5175ea783bb6705ffee28451328becc3ec0fd06b84025368551c6b9da1d6e"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
